@@ -1,1 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Days+One&display=swap');
+
 @import 'tailwindcss';
+
+@theme {
+	--font-display: 'Days One', sans-serif;
+	--font-sans: 'Cabin', sans-serif;
+}
